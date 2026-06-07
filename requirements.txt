@@ -1,0 +1,2 @@
+# Optional: only needed for --llm reasoning mode
+anthropic>=0.40.0

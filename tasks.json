@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Submit AI Agent project to ECampus",
+    "deadline": "2026-06-06T23:59:00",
+    "importance": 5,
+    "effort_hours": 2,
+    "blocked": false
+  },
+  {
+    "title": "Prepare entrepreneurship group presentation",
+    "deadline": "2026-06-08T10:00:00",
+    "importance": 4,
+    "effort_hours": 3,
+    "blocked": false
+  },
+  {
+    "title": "Read chapter 7 for next week",
+    "deadline": "2026-06-12T09:00:00",
+    "importance": 2,
+    "effort_hours": 2,
+    "blocked": false
+  },
+  {
+    "title": "Wait for teammate to share slide template",
+    "deadline": "2026-06-07T18:00:00",
+    "importance": 3,
+    "effort_hours": 1,
+    "blocked": true
+  },
+  {
+    "title": "Reply to professor's email",
+    "deadline": "2026-06-05T17:00:00",
+    "importance": 4,
+    "effort_hours": 0.25,
+    "blocked": false
+  }
+]
